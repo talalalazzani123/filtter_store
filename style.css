@@ -1,0 +1,27 @@
+.myBody1{
+    background-image: url("images/7.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+    text-align: center;
+}
+.myBody2{
+   background-color: #f1a0a0;
+}
+nav{
+    background-color: gray;
+    border-radius: 0px 20px;
+    width: 20%;
+    padding: 30px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.mainH2,.mainP{
+    color: #fff;
+}
+.myFig img{
+    width: 15%;
+}
+.myFig{
+    width: 40%;
+}
